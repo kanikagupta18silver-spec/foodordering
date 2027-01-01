@@ -444,11 +444,7 @@
 
             try {
 
-                const response = await fetch(
-                    "http://127.0.0.1:8000/api/restaurants/"
-                );
-
-                const data = await response.json();
+                const data = await SmartDineAPI.request("/restaurants/");
 
                 const restaurants = Array.isArray(data)
                     ? data
@@ -488,15 +484,9 @@
 
             try {
 
-                const response = await fetch(
-                    `http://127.0.0.1:8000/api/restaurants/${restaurantId}/food-items/`
+                const data = await SmartDineAPI.request(
+                    `/restaurants/${restaurantId}/food-items/`
                 );
-
-                if (!response.ok) {
-                    throw new Error("Food API not available");
-                }
-
-                const data = await response.json();
 
                 allFoods = Array.isArray(data)
                     ? data
@@ -525,15 +515,9 @@
 
             try {
 
-                const response = await fetch(
-                    `http://127.0.0.1:8000/api/restaurants/${restaurantId}/categories/`
+                const data = await SmartDineAPI.request(
+                    `/restaurants/${restaurantId}/categories/`
                 );
-
-                if (!response.ok) {
-                    throw new Error("Category API not available");
-                }
-
-                const data = await response.json();
 
                 const categories = Array.isArray(data)
                     ? data
