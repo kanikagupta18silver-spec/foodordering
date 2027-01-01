@@ -1,8 +1,8 @@
 # SmartDine — Multi-Restaurant Food Ordering & Smart Dining Platform
 
-**Live Demo:** [https://kanikagupta18silver-spec.github.io/foodordering/](https://kanikagupta18silver-spec.github.io/foodordering/)
+**Live Demo:** [https://foodordering-jjjcyrxvht8uuibsf2dury.streamlit.app/](https://foodordering-jjjcyrxvht8uuibsf2dury.streamlit.app/)
 
-> **Note:** The GitHub Pages Live Demo runs the interactive static frontend with built-in sample restaurant, menu, dietary filter, and guest-cart data. To use authentication, order persistence, reviews, QR generation, and admin analytics, run the Django REST backend locally using the instructions below.
+> **Note:** The Live Demo runs on Streamlit Community Cloud (`streamlit_app.py`) connected directly to the Django ORM with sample restaurants, menus, cart & checkout, order tracking, reviews, QR codes, and demand/waste forecasts. You can also run the full HTML/CSS/JS frontend + Django REST API locally using the instructions below.
 
 ## Features
 - **Multi-Restaurant Discovery & Menus:** Browse restaurants, search by name/city, filter by category, and customize dishes (`less spicy`, `no onion`, `extra cheese`, `less oil`, `no sugar`, `extra crispy`).
